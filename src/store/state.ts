@@ -20,7 +20,9 @@ export const useStateStore = defineStore(`${name}.state`, {
         expansions: [],
         difficultyLevel: DifficultyLevel.VERY_EASY
       },
-      rounds: []
+      rounds: [],
+      finalScoringAmount: undefined,
+      gameStatsSend: false
     } as State
   },
   actions: {
